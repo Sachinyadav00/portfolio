@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import toast, { Toaster } from "react-hot-toast";
 
-const backendUrl = import.meta.env.VITE_BACKEND_URL; // Make sure your .env has VITE_BACKEND_URL
+const backendUrl = import.meta.env.VITE_BACKEND_URL;
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });

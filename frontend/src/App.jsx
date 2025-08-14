@@ -30,10 +30,10 @@ const App = () => {
               <ScrollAnimationWrapper delay={0.4}>
                 <Projects />
               </ScrollAnimationWrapper>
-               <ScrollAnimationWrapper delay={0.6}>
+              <ScrollAnimationWrapper delay={0.6}>
                 <About />
               </ScrollAnimationWrapper>
-              <ScrollAnimationWrapper delay={0.8}>
+              <ScrollAnimationWrapper delay={0.6}>
                 <Contact />
               </ScrollAnimationWrapper>
             </div>
