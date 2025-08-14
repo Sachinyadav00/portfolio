@@ -1,8 +1,8 @@
-
-
 import { useState } from "react";
 import { motion } from "framer-motion";
 import toast, { Toaster } from "react-hot-toast";
+
+const backendUrl = import.meta.env.VITE_BACKEND_URL; // Make sure your .env has VITE_BACKEND_URL
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -16,7 +16,7 @@ export default function Contact() {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:5000/send-email", {
+      const res = await fetch(`${backendUrl}/send-email`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),
@@ -30,6 +30,7 @@ export default function Contact() {
       }
     } catch (err) {
       toast.error("Something went wrong!");
+      console.error(err);
     } finally {
       setLoading(false);
     }
